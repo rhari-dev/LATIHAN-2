@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="LATIHAN 2/LATIHAN 2.vcxproj" />
+  <Project Path="TempConversion/TempConversion.vcxproj" />
+</Solution>
